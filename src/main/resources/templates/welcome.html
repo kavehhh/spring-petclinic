@@ -5,6 +5,40 @@
 <body>
 
   <h2 th:text="#{welcome}">Welcome</h2>
+  
+  <div class="row">
+    <div class="col-md-4">
+      <div class="card mb-4">
+        <div class="card-body text-center">
+          <i class="fa fa-search fa-3x mb-3" aria-hidden="true"></i>
+          <h4 class="card-title" th:text="#{findOwners}">Find Owners</h4>
+          <p class="card-text" th:text="#{home.findOwnersDescription}">Search for pet owners in the system</p>
+          <a th:href="@{/owners/find}" class="btn btn-primary" th:text="#{findOwners}">Find Owners</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card mb-4">
+        <div class="card-body text-center">
+          <i class="fa fa-plus-square fa-3x mb-3" aria-hidden="true"></i>
+          <h4 class="card-title" th:text="#{addNewPet}">Add Pet</h4>
+          <p class="card-text" th:text="#{home.addPetDescription}">Add a new pet to an owner's record</p>
+          <a th:href="@{/owners/find}" class="btn btn-primary" th:text="#{addNewPet}">Add Pet</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card mb-4">
+        <div class="card-body text-center">
+          <i class="fa fa-th-list fa-3x mb-3" aria-hidden="true"></i>
+          <h4 class="card-title" th:text="#{vets}">Veterinarians</h4>
+          <p class="card-text" th:text="#{home.vetsDescription}">View all veterinarians and their specialties</p>
+          <a th:href="@{/vets.html}" class="btn btn-primary" th:text="#{vets}">Veterinarians</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  
   <div class="row">
     <div class="col-md-12">
       <img class="img-responsive" src="../static/resources/images/pets.png" th:src="@{/resources/images/pets.png}" />
