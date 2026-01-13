@@ -5,6 +5,29 @@
 <body>
 
   <h2 th:text="#{welcome}">Welcome</h2>
+
+  <div class="row g-3 mb-4">
+    <div class="col-12 col-md-4">
+      <a class="btn btn-primary btn-lg w-100 text-start" th:href="@{/owners}">
+        <span class="fa fa-users me-2" aria-hidden="true"></span>
+        <span th:text="#{owners}">Owners</span>
+      </a>
+    </div>
+    <div class="col-12 col-md-4">
+      <a class="btn btn-primary btn-lg w-100 text-start" th:href="@{/owners/find}">
+        <span class="fa fa-paw me-2" aria-hidden="true"></span>
+        <span th:text="#{addNewPet}">Add New Pet</span>
+      </a>
+      <div class="text-muted small mt-1" th:text="#{homepage.addPet.hint}">Find an owner, then add a pet from the owner details page.</div>
+    </div>
+    <div class="col-12 col-md-4">
+      <a class="btn btn-primary btn-lg w-100 text-start" th:href="@{/vets.html}">
+        <span class="fa fa-th-list me-2" aria-hidden="true"></span>
+        <span th:text="#{vets}">Veterinarians</span>
+      </a>
+    </div>
+  </div>
+
   <div class="row">
     <div class="col-md-12">
       <img class="img-responsive" src="../static/resources/images/pets.png" th:src="@{/resources/images/pets.png}" />
